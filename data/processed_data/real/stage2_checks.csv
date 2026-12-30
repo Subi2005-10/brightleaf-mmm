@@ -1,0 +1,13 @@
+check,result,detail
+Festival file: no missing dates,PASS,
+"Festival file: no duplicate (festival, date)",PASS,
+Festival file: every festival has one date per year (2022-24),PASS,
+IPL / sale events: end date on or after start date,PASS,
+"CPI: 36 consecutive months, no gaps or duplicates",PASS,
+CPI: values in a plausible range (0-15%),PASS,"min 3.54, max 7.79"
+"Weeks: 156 consecutive Mondays, no gaps",PASS,
+Weeks: no duplicates,PASS,
+Events: unique event_id,PASS,45 events
+Bridge: every event inside the modelling window mapped to at least one week,PASS,"outside window (kept in dim_event, no week): New Year's Eve 2024-12-31"
+"Bridge: no duplicate (week, event)",PASS,
+CPI weekly: every week has a CPI value,PASS,

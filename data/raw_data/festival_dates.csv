@@ -1,0 +1,34 @@
+event_id,event_key,event_name,event_date,source,source_url,licence,event_type
+EV001,pongal,Pongal,2022-01-14,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV002,holi,Holi,2022-03-18,Python holidays package (India calendar),https://pypi.org/project/holidays/,MIT,festival
+EV003,eid,Id-ul-Fitr,2022-05-03,Python holidays package (India calendar),https://pypi.org/project/holidays/,MIT,festival
+EV004,raksha_bandhan,Raksha Bandhan,2022-08-11,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV005,ganesh,Ganesh Chaturthi,2022-08-31,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV006,onam,Onam (Thiruvonam),2022-09-08,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV007,navratri_start,Navratri (start),2022-09-26,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV008,dussehra,Dussehra,2022-10-05,Python holidays package (India calendar),https://pypi.org/project/holidays/,MIT,festival
+EV009,diwali,Diwali (Deepavali),2022-10-24,Python holidays package (India calendar),https://pypi.org/project/holidays/,MIT,festival
+EV010,christmas,Christmas,2022-12-25,Python holidays package (India calendar),https://pypi.org/project/holidays/,MIT,festival
+EV011,new_year,New Year's Eve,2022-12-31,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV012,pongal,Pongal,2023-01-15,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV013,holi,Holi,2023-03-08,Python holidays package (India calendar),https://pypi.org/project/holidays/,MIT,festival
+EV014,eid,Id-ul-Fitr,2023-04-22,Python holidays package (India calendar),https://pypi.org/project/holidays/,MIT,festival
+EV015,onam,Onam (Thiruvonam),2023-08-29,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV016,raksha_bandhan,Raksha Bandhan,2023-08-30,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV017,ganesh,Ganesh Chaturthi,2023-09-19,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV018,navratri_start,Navratri (start),2023-10-15,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV019,dussehra,Dussehra,2023-10-24,Python holidays package (India calendar),https://pypi.org/project/holidays/,MIT,festival
+EV020,diwali,Diwali (Deepavali),2023-11-12,Python holidays package (India calendar),https://pypi.org/project/holidays/,MIT,festival
+EV021,christmas,Christmas,2023-12-25,Python holidays package (India calendar),https://pypi.org/project/holidays/,MIT,festival
+EV022,new_year,New Year's Eve,2023-12-31,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV023,pongal,Pongal,2024-01-15,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV024,holi,Holi,2024-03-25,Python holidays package (India calendar),https://pypi.org/project/holidays/,MIT,festival
+EV025,eid,Id-ul-Fitr,2024-04-11,Python holidays package (India calendar),https://pypi.org/project/holidays/,MIT,festival
+EV026,raksha_bandhan,Raksha Bandhan,2024-08-19,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV027,ganesh,Ganesh Chaturthi,2024-09-07,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV028,onam,Onam (Thiruvonam),2024-09-15,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV029,navratri_start,Navratri (start),2024-10-03,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival
+EV030,dussehra,Dussehra,2024-10-12,Python holidays package (India calendar),https://pypi.org/project/holidays/,MIT,festival
+EV031,diwali,Diwali (Deepavali),2024-10-31,Python holidays package (India calendar),https://pypi.org/project/holidays/,MIT,festival
+EV032,christmas,Christmas,2024-12-25,Python holidays package (India calendar),https://pypi.org/project/holidays/,MIT,festival
+EV033,new_year,New Year's Eve,2024-12-31,Public festival calendar (manually recorded),,Public facts (dates are not copyrightable),festival

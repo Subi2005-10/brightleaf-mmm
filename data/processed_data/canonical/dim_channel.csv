@@ -1,0 +1,6 @@
+channel_id,channel_name,channel_type,buying_unit
+tv,TV,ATL,GRP
+youtube,YouTube,digital video,impressions_mn
+meta,Meta (Facebook + Instagram),digital social,impressions_mn
+retail_media,Retail media (marketplaces),retail,impressions_mn
+influencer,Influencer,creator,views_mn

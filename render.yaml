@@ -1,0 +1,19 @@
+# One-click deploy on Render: New > Blueprint > pick this repo. Creates two free web services.
+services:
+  - type: web
+    name: brightleaf-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+  - type: web
+    name: brightleaf-dashboard
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerCommand: sh -c "streamlit run app/streamlit_app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true"
+    envVars:
+      - key: API_DOCS_URL
+        value: https://brightleaf-api.onrender.com/docs
+      - key: GITHUB_URL
+        value: https://github.com/

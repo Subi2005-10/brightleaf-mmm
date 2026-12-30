@@ -1,0 +1,97 @@
+{
+  "description": "True parameters used to generate Brightleaf data. Use ONLY to validate model recovery.",
+  "seed": 42,
+  "weeks": 156,
+  "period": [
+    "2022-01-03",
+    "2024-12-23"
+  ],
+  "units": "₹ crore for sales and spend",
+  "adstock": "geometric, normalised weights, l_max=8",
+  "saturation": "Hill: z^s/(z^s+K^s), z = adstocked spend / mean adstocked spend",
+  "channels": {
+    "tv": {
+      "decay": 0.7,
+      "K": 0.55,
+      "s": 1.3,
+      "roi": 1.6,
+      "beta": 2.6099,
+      "scale_mean_adstock": 0.9332,
+      "total_spend_cr": 144.0,
+      "total_contribution_cr": 230.4,
+      "marginal_roi": 0.614
+    },
+    "youtube": {
+      "decay": 0.45,
+      "K": 1.0,
+      "s": 1.1,
+      "roi": 2.2,
+      "beta": 1.5564,
+      "scale_mean_adstock": 0.3459,
+      "total_spend_cr": 54.0,
+      "total_contribution_cr": 118.8,
+      "marginal_roi": 1.195
+    },
+    "meta": {
+      "decay": 0.3,
+      "K": 1.1,
+      "s": 1.0,
+      "roi": 2.6,
+      "beta": 1.9168,
+      "scale_mean_adstock": 0.3463,
+      "total_spend_cr": 54.0,
+      "total_contribution_cr": 140.4,
+      "marginal_roi": 1.35
+    },
+    "retail_media": {
+      "decay": 0.15,
+      "K": 2.2,
+      "s": 1.0,
+      "roi": 3.4,
+      "beta": 3.1579,
+      "scale_mean_adstock": 0.277,
+      "total_spend_cr": 43.2,
+      "total_contribution_cr": 146.88,
+      "marginal_roi": 2.287
+    },
+    "influencer": {
+      "decay": 0.4,
+      "K": 0.8,
+      "s": 1.2,
+      "roi": 1.3,
+      "beta": 0.6583,
+      "scale_mean_adstock": 0.1387,
+      "total_spend_cr": 21.6,
+      "total_contribution_cr": 28.08,
+      "marginal_roi": 0.417
+    }
+  },
+  "baseline": {
+    "B0_cr_per_week": 22.0,
+    "trend_growth_per_year": 0.06,
+    "price_elasticity": -1.2,
+    "promo_uplift_per_unit_depth": 1.2,
+    "post_promo_dip": 0.3,
+    "distribution_elasticity": 0.9,
+    "competitor_index_effect_per_point": -0.0025,
+    "competitor_price_elasticity": 0.4,
+    "cpi_effect_per_pp": -0.012,
+    "festival_uplifts": {
+      "fest_diwali": 0.2,
+      "fest_pre_diwali": 0.1,
+      "fest_dussehra_navratri": 0.05,
+      "fest_holi": 0.06,
+      "fest_eid": 0.05,
+      "fest_raksha_bandhan": 0.05,
+      "fest_onam": 0.03,
+      "fest_pongal": 0.03,
+      "fest_ganesh": 0.03,
+      "fest_christmas_ny": 0.04,
+      "ipl_season": 0.05
+    },
+    "noise_sd": 0.025
+  },
+  "shares": {
+    "media_share_of_sales": 0.1598
+  }
+}

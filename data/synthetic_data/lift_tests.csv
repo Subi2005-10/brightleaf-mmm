@@ -1,0 +1,4 @@
+test_id,channel,design,start_week,weeks,spend_withheld_cr,measured_iroi,ci90_low,ci90_high
+LT-01,meta,"geo holdout (spend paused in 25% of regions), scaled to national",2023-06-05,4,1.16,2.376,1.719,3.034
+LT-02,youtube,"geo holdout (spend paused in 25% of regions), scaled to national",2024-02-05,4,1.155,2.184,1.655,2.714
+LT-03,retail_media,"geo holdout (spend paused in 25% of regions), scaled to national",2024-05-06,4,0.939,4.155,3.247,5.064
