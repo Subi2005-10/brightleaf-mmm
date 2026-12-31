@@ -1,0 +1,41 @@
+<svg width="168" height="168" viewBox="0 0 400 400" role="img" aria-label="Brightleaf Foods round badge with two barley stalks around a cursive BL monogram">
+<defs>
+<radialGradient id="sbRose" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#F2A7B8" stop-opacity="0.75"></stop>
+<stop offset="60%" stop-color="#F7C6D0" stop-opacity="0.45"></stop>
+<stop offset="100%" stop-color="#FBFAF4" stop-opacity="0"></stop>
+</radialGradient>
+<path id="sbArcTop" d="M70 200 A130 130 0 0 1 330 200"></path>
+<path id="sbArcBottom" d="M62 200 A138 138 0 0 0 338 200"></path>
+</defs>
+<circle cx="200" cy="200" r="190" fill="#1F4D2B"></circle>
+<circle cx="200" cy="200" r="176" fill="none" stroke="#F2C14E" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"></circle>
+<circle cx="200" cy="200" r="108" fill="#FBFAF4"></circle>
+<ellipse cx="200" cy="198" rx="82" ry="62" fill="url(#sbRose)"></ellipse>
+<text font-family="'Baloo 2', 'Trebuchet MS', sans-serif" font-size="40" font-weight="800" letter-spacing="8" fill="#FBFAF4">
+<textPath href="#sbArcTop" startOffset="50%" text-anchor="middle">BRIGHTLEAF</textPath>
+</text>
+<text font-family="'Baloo 2', 'Trebuchet MS', sans-serif" font-size="21" font-weight="700" letter-spacing="6" fill="#F2C14E">
+<textPath href="#sbArcBottom" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">SNACKS · BISCUITS</textPath>
+</text>
+<g fill="none" stroke="#5E8A34" stroke-width="5" stroke-linecap="round">
+<path d="M150 292 C122 262 112 220 122 176"></path>
+<path d="M250 292 C278 262 288 220 278 176"></path>
+</g>
+<g fill="#F2C14E" stroke="#B9822A" stroke-width="2">
+<ellipse cx="128" cy="258" rx="8" ry="15" transform="rotate(-60 128 258)"></ellipse>
+<ellipse cx="146" cy="252" rx="8" ry="15" transform="rotate(10 146 252)"></ellipse>
+<ellipse cx="116" cy="228" rx="8" ry="15" transform="rotate(-50 116 228)"></ellipse>
+<ellipse cx="134" cy="218" rx="8" ry="15" transform="rotate(15 134 218)"></ellipse>
+<ellipse cx="112" cy="196" rx="7" ry="14" transform="rotate(-35 112 196)"></ellipse>
+<ellipse cx="130" cy="186" rx="7" ry="14" transform="rotate(25 130 186)"></ellipse>
+<ellipse cx="272" cy="258" rx="8" ry="15" transform="rotate(60 272 258)"></ellipse>
+<ellipse cx="254" cy="252" rx="8" ry="15" transform="rotate(-10 254 252)"></ellipse>
+<ellipse cx="284" cy="228" rx="8" ry="15" transform="rotate(50 284 228)"></ellipse>
+<ellipse cx="266" cy="218" rx="8" ry="15" transform="rotate(-15 266 218)"></ellipse>
+<ellipse cx="288" cy="196" rx="7" ry="14" transform="rotate(35 288 196)"></ellipse>
+<ellipse cx="270" cy="186" rx="7" ry="14" transform="rotate(-25 270 186)"></ellipse>
+</g>
+
+<text x="200" y="226" text-anchor="middle" font-family="'Dancing Script', 'Brush Script MT', cursive" font-size="100" font-weight="700" fill="#141414" aria-label="BL">BL</text>
+</svg>
